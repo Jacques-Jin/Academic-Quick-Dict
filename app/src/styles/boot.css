@@ -1,0 +1,195 @@
+/* 启动四拍：点 → 线 → 展开 → 淡入，总长 var(--boot-ms)（PRD 2.1） */
+.boot-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 20;
+  pointer-events: none;
+}
+
+.boot-overlay__half {
+  position: absolute;
+  left: 0;
+  right: 0;
+  height: 50%;
+  background: linear-gradient(180deg, var(--bg-from), var(--bg-to));
+  animation: boot-open var(--boot-ms) ease both;
+}
+
+.boot-overlay__half--top {
+  top: 0;
+  transform-origin: bottom;
+}
+
+.boot-overlay__half--bottom {
+  bottom: 0;
+  transform-origin: top;
+}
+
+.boot-overlay__track {
+  position: absolute;
+  top: 50%;
+  left: 8%;
+  right: 8%;
+  height: 2px;
+  margin-top: -1px;
+}
+
+.boot-overlay__line {
+  position: absolute;
+  inset: 0;
+  background: var(--line-core);
+  box-shadow:
+    0 0 6px var(--line-glow),
+    0 0 18px var(--line-glow);
+  transform-origin: left;
+  animation: boot-line var(--boot-ms) ease both;
+}
+
+.boot-overlay__dot {
+  position: absolute;
+  inset: 0;
+  animation: boot-dot var(--boot-ms) ease both;
+}
+
+.boot-overlay__dot::after {
+  content: '';
+  position: absolute;
+  right: -2px;
+  top: -1px;
+  width: 4px;
+  height: 4px;
+  border-radius: 50%;
+  background: var(--line-core);
+  box-shadow: 0 0 18px var(--line-glow);
+}
+
+/* 第 1 拍：亮点在左端亮起；第 2 拍：亮点带着亮线滑到右端 */
+@keyframes boot-dot {
+  0% {
+    transform: translateX(-100%);
+    opacity: 0;
+  }
+  19% {
+    transform: translateX(-100%);
+    opacity: 1;
+  }
+  57%,
+  100% {
+    transform: translateX(0);
+    opacity: 0;
+  }
+}
+
+@keyframes boot-line {
+  0%,
+  19% {
+    transform: scaleX(0);
+    opacity: 1;
+  }
+  57% {
+    transform: scaleX(1);
+    opacity: 1;
+  }
+  86%,
+  100% {
+    transform: scaleX(1);
+    opacity: 0;
+  }
+}
+
+/* 第 3 拍：上下两片向上下展开，露出页面 */
+@keyframes boot-open {
+  0%,
+  57% {
+    transform: scaleY(1);
+  }
+  86%,
+  100% {
+    transform: scaleY(0);
+  }
+}
+
+/* 第 4 拍：内容淡入 */
+@keyframes boot-content {
+  0%,
+  86% {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.app-main,
+.dock {
+  animation: boot-content var(--boot-ms) ease both;
+}
+
+/* 减少动效：亮线静止，遮罩与内容只做淡入（PRD 2.1） */
+@keyframes boot-fade-out {
+  from {
+    opacity: 1;
+  }
+  to {
+    opacity: 0;
+  }
+}
+
+@keyframes boot-fade-in {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .boot-overlay {
+    animation: boot-fade-out var(--boot-ms) ease both;
+  }
+
+  .boot-overlay__half,
+  .boot-overlay__line,
+  .boot-overlay__dot {
+    animation: none;
+  }
+
+  .boot-overlay__line {
+    opacity: 0.6;
+  }
+
+  .boot-overlay__dot {
+    opacity: 0;
+  }
+
+  .app-main,
+  .dock {
+    animation: boot-fade-in var(--boot-ms) ease both;
+  }
+}
+
+html[data-motion='reduced'] .boot-overlay {
+  animation: boot-fade-out var(--boot-ms) ease both;
+}
+
+html[data-motion='reduced'] .boot-overlay__half,
+html[data-motion='reduced'] .boot-overlay__line,
+html[data-motion='reduced'] .boot-overlay__dot {
+  animation: none;
+}
+
+html[data-motion='reduced'] .boot-overlay__line {
+  opacity: 0.6;
+}
+
+html[data-motion='reduced'] .boot-overlay__dot {
+  opacity: 0;
+}
+
+html[data-motion='reduced'] .app-main,
+html[data-motion='reduced'] .dock {
+  animation: boot-fade-in var(--boot-ms) ease both;
+}

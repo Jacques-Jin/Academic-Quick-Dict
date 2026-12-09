@@ -1,0 +1,11 @@
+{
+  "id": "neuro-en",
+  "name": "神经工程学术词库",
+  "version": "0.2.0",
+  "schema_version": 1,
+  "entry_count": 35,
+  "sha256": "be336f97daffa21eeb8837c79d8c97d476b606b587ac888073aaae3e6d4d96e6",
+  "note": "差异测试包 v0.2（相对 v0.1 新增 12 条、删除 2 条、修改 5 条）",
+  "highlight_default": true,
+  "built_at": "2026-12-08"
+}

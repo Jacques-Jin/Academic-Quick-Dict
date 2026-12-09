@@ -1,0 +1,122 @@
+[
+  {
+    "file": "01-electroencephalography.png",
+    "expected": "electroencephalography",
+    "pdf": "00-全体/2-The idea in one page_what we are really testing/00-Comparison of an open-hardware electroencephalography amplifier with medical grade device in brain-computer interface applications - Frey.pdf",
+    "page": 1
+  },
+  {
+    "file": "02-impedance.png",
+    "expected": "impedance",
+    "pdf": "00-全体/2-The idea in one page_what we are really testing/00-Comparison of an open-hardware electroencephalography amplifier with medical grade device in brain-computer interface applications - Frey.pdf",
+    "page": 2
+  },
+  {
+    "file": "03-filter.png",
+    "expected": "filter",
+    "pdf": "00-全体/3-The signals, in plain language/01-The neurophysiological bases of EEG and EEG measurement_ A review for the rest of us - Jackson.pdf",
+    "page": 1
+  },
+  {
+    "file": "04-signal.png",
+    "expected": "signal",
+    "pdf": "00-全体/3-The signals, in plain language/01-The neurophysiological bases of EEG and EEG measurement_ A review for the rest of us - Jackson.pdf",
+    "page": 2
+  },
+  {
+    "file": "05-ground.png",
+    "expected": "ground",
+    "pdf": "00-全体/6-Validation_how we will know it works/01-The lab streaming layer for synchronized multimodal recording - Kothe.pdf",
+    "page": 1
+  },
+  {
+    "file": "06-frequency.png",
+    "expected": "frequency",
+    "pdf": "00-全体/6-Validation_how we will know it works/01-The lab streaming layer for synchronized multimodal recording - Kothe.pdf",
+    "page": 2
+  },
+  {
+    "file": "07-signal.png",
+    "expected": "signal",
+    "pdf": "01-机械组/3-Core papers_electrodes and the skin contact/00-3D Printed Dry EEG Electrodes - Krachunov.pdf",
+    "page": 1
+  },
+  {
+    "file": "08-electrode.png",
+    "expected": "electrode",
+    "pdf": "01-机械组/3-Core papers_electrodes and the skin contact/00-3D Printed Dry EEG Electrodes - Krachunov.pdf",
+    "page": 2
+  },
+  {
+    "file": "09-impedance.png",
+    "expected": "impedance",
+    "pdf": "01-机械组/3-Core papers_electrodes and the skin contact/01-Fully 3D-Printed Dry EEG Electrodes - Tong.pdf",
+    "page": 1
+  },
+  {
+    "file": "10-reference.png",
+    "expected": "reference",
+    "pdf": "01-机械组/3-Core papers_electrodes and the skin contact/01-Fully 3D-Printed Dry EEG Electrodes - Tong.pdf",
+    "page": 2
+  },
+  {
+    "file": "11-channel.png",
+    "expected": "channel",
+    "pdf": "01-机械组/4-Electrode placement and head fit/00-10-20, 10-10, and 10-5 systems revisited - Their validity as relative head-surface-based positioning systems - Jurcak.pdf",
+    "page": 1
+  },
+  {
+    "file": "12-signal.png",
+    "expected": "signal",
+    "pdf": "01-机械组/4-Electrode placement and head fit/00-10-20, 10-10, and 10-5 systems revisited - Their validity as relative head-surface-based positioning systems - Jurcak.pdf",
+    "page": 2
+  },
+  {
+    "file": "13-electroencephalography.png",
+    "expected": "electroencephalography",
+    "pdf": "02-电子组/5-Open boards to study (do not reinvent what is documented)/01-Comparison of an open-hardware electroencephalography amplifier with medical grade device in brain-computer interface applications - Frey.pdf",
+    "page": 1
+  },
+  {
+    "file": "14-impedance.png",
+    "expected": "impedance",
+    "pdf": "02-电子组/5-Open boards to study (do not reinvent what is documented)/01-Comparison of an open-hardware electroencephalography amplifier with medical grade device in brain-computer interface applications - Frey.pdf",
+    "page": 2
+  },
+  {
+    "file": "15-ground.png",
+    "expected": "ground",
+    "pdf": "02-电子组/7-Wireless link and firmware (shared with Software)/99-The lab streaming layer for synchronized multimodal recording - Kothe.pdf",
+    "page": 1
+  },
+  {
+    "file": "16-frequency.png",
+    "expected": "frequency",
+    "pdf": "02-电子组/7-Wireless link and firmware (shared with Software)/99-The lab streaming layer for synchronized multimodal recording - Kothe.pdf",
+    "page": 2
+  },
+  {
+    "file": "17-latency.png",
+    "expected": "latency",
+    "pdf": "03-软件组/3-Foundations/00-Filter Effects and Filter Artifacts in the Analysis of Electrophysiological Data - Widmann.pdf",
+    "page": 1
+  },
+  {
+    "file": "18-filter.png",
+    "expected": "filter",
+    "pdf": "03-软件组/3-Foundations/00-Filter Effects and Filter Artifacts in the Analysis of Electrophysiological Data - Widmann.pdf",
+    "page": 2
+  },
+  {
+    "file": "19-signal.png",
+    "expected": "signal",
+    "pdf": "03-软件组/5-Data_the project's own recordings first/99-BETA_ A Large Benchmark Database Toward SSVEP-BCI Application - Liu.pdf",
+    "page": 1
+  },
+  {
+    "file": "20-noise.png",
+    "expected": "noise",
+    "pdf": "03-软件组/5-Data_the project's own recordings first/99-BETA_ A Large Benchmark Database Toward SSVEP-BCI Application - Liu.pdf",
+    "page": 2
+  }
+]

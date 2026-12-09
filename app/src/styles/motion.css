@@ -1,0 +1,87 @@
+/* 取词与图钉的动效：只动 transform / opacity */
+
+/* 识别中：竖直亮线从左到右循环扫，每程时长由组件给 */
+@keyframes capture-sweep-loop {
+  from {
+    transform: translateX(0);
+  }
+  to {
+    transform: translateX(calc(100% - 2px));
+  }
+}
+
+/* 返回后：单程扫过一遍 */
+@keyframes capture-sweep-once {
+  from {
+    transform: translateX(0);
+  }
+  to {
+    transform: translateX(calc(100% - 2px));
+  }
+}
+
+/* 确认选区：整体闪亮 180 ms */
+@keyframes capture-flash {
+  from {
+    background: rgba(255, 245, 220, 0.72);
+    box-shadow:
+      0 0 0 1px var(--line-core),
+      0 0 26px var(--line-glow);
+  }
+  to {
+    background: rgba(255, 196, 107, 0.08);
+  }
+}
+
+/* 图钉滑入 180 ms */
+@keyframes pin-in {
+  from {
+    opacity: 0;
+    transform: translateY(12px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.crop-box--flash .crop-box__selection {
+  animation: capture-flash 180ms ease-out both;
+}
+
+.pin-panel {
+  animation: pin-in 180ms ease-out both;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .crop-box--flash .crop-box__selection,
+  .pin-panel {
+    animation: none;
+  }
+}
+
+/* 设置里的动效档位：减弱只留淡入，关闭什么都不做 */
+@keyframes pin-fade {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+html[data-motion='reduced'] .crop-box--flash .crop-box__selection,
+html[data-motion='reduced'] .glow-line__core {
+  animation: none;
+}
+
+html[data-motion='reduced'] .pin-panel {
+  animation: pin-fade 180ms ease-out both;
+}
+
+html[data-motion='off'] *,
+html[data-motion='off'] *::before,
+html[data-motion='off'] *::after {
+  animation: none !important;
+  transition: none !important;
+}

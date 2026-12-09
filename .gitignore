@@ -1,0 +1,12 @@
+# 本机数据与构建产物不入库
+userdata/
+cache/
+app/.cache/
+app/node_modules/
+app/dist/
+
+# 系统与编辑器杂项
+Thumbs.db
+desktop.ini
+.DS_Store
+*.log

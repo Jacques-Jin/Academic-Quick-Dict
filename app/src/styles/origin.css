@@ -1,0 +1,380 @@
+/* 出处查询与阅读器（PRD F5 / F6） */
+
+.origin-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-top: 18px;
+}
+
+.origin-head__title {
+  display: flex;
+  align-items: baseline;
+  gap: 12px;
+}
+
+.origin-head__title h1 {
+  margin: 0;
+  font-size: 20px;
+  font-weight: 600;
+}
+
+.origin-head__term {
+  padding: 2px 10px;
+  border: 1px solid rgba(255, 196, 107, 0.4);
+  border-radius: 999px;
+  font-size: 13px;
+  color: #ffd9a3;
+}
+
+.origin-head__actions {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.origin-query {
+  display: flex;
+  gap: 8px;
+  margin-top: 16px;
+}
+
+.origin-query__input {
+  flex: 1;
+  min-width: 0;
+  padding: 8px 12px;
+  border: 1px solid rgba(255, 255, 255, 0.16);
+  border-radius: 8px;
+  background: rgba(255, 255, 255, 0.04);
+  font-family: var(--font-latin), var(--font-cjk);
+  font-size: 14px;
+}
+
+.origin-query__input:focus {
+  border-color: rgba(255, 196, 107, 0.6);
+  background: rgba(255, 196, 107, 0.06);
+}
+
+/* 扫描进度 */
+.scan-progress {
+  margin-top: 16px;
+  padding: 12px 14px;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: var(--radius);
+  background: var(--panel);
+}
+
+.scan-progress__row {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-top: 10px;
+  font-size: 13px;
+}
+
+.scan-progress__count {
+  font-variant-numeric: tabular-nums;
+}
+
+.scan-progress__eta {
+  flex: 1;
+  color: var(--text-dim);
+}
+
+.scan-progress__file {
+  margin-top: 6px;
+  overflow: hidden;
+  font-size: 12px;
+  color: var(--text-dim);
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+/* 五项统计 */
+.stats-bar {
+  margin-top: 16px;
+  padding: 12px 14px;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: var(--radius);
+  background: var(--panel);
+}
+
+.stats-bar__items {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: 10px;
+}
+
+.stats-bar__item {
+  display: grid;
+  gap: 2px;
+}
+
+.stats-bar__value {
+  font-size: 16px;
+  font-weight: 600;
+  font-variant-numeric: tabular-nums;
+}
+
+.stats-bar__label {
+  font-size: 12px;
+  color: var(--text-dim);
+}
+
+.stats-bar__meta {
+  margin-top: 10px;
+  font-size: 12px;
+  color: var(--text-dim);
+}
+
+@media (max-width: 720px) {
+  .stats-bar__items {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+.origin-result-bar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  margin-top: 18px;
+  font-size: 13px;
+  color: var(--text-dim);
+}
+
+.hit-groups {
+  display: grid;
+  gap: 12px;
+  margin-top: 12px;
+}
+
+.hit-group {
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: var(--radius);
+  background: var(--panel);
+}
+
+.hit-group__head {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 10px 14px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.06);
+}
+
+.hit-group__title {
+  overflow: hidden;
+  font-size: 13px;
+  font-weight: 600;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.hit-group__count {
+  flex: none;
+  font-size: 12px;
+  color: #ffd9a3;
+}
+
+.hit-group__rows {
+  display: grid;
+}
+
+.hit-row {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  gap: 4px 12px;
+  padding: 10px 14px;
+  border-left: 2px solid transparent;
+  color: inherit;
+  text-decoration: none;
+}
+
+.hit-row + .hit-row {
+  border-top: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.hit-row:hover {
+  border-left-color: var(--line-glow);
+  background: rgba(255, 196, 107, 0.06);
+}
+
+.hit-row__page {
+  font-size: 12px;
+  color: var(--text-dim);
+  font-variant-numeric: tabular-nums;
+}
+
+.hit-row__doc {
+  grid-column: 2;
+  overflow: hidden;
+  font-size: 12px;
+  color: var(--text-dim);
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.hit-row__sentence {
+  grid-column: 2;
+  font-size: 13px;
+  line-height: 1.7;
+}
+
+.hit-row__mark,
+.text-layer__mark {
+  padding: 0 2px;
+  border-radius: 3px;
+  background: rgba(255, 196, 107, 0.28);
+  color: #fff5dc;
+}
+
+/* 弹窗 */
+.modal-backdrop {
+  position: fixed;
+  inset: 0;
+  z-index: 30;
+  display: grid;
+  place-items: center;
+  background: rgba(15, 10, 18, 0.6);
+}
+
+.modal {
+  width: min(460px, calc(100vw - 48px));
+  padding: 20px 22px;
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  border-radius: var(--radius);
+  background: rgba(27, 20, 32, 0.94);
+  backdrop-filter: blur(var(--panel-blur));
+}
+
+.modal__title {
+  margin: 0 0 14px;
+  font-size: 16px;
+  font-weight: 600;
+}
+
+.modal__field {
+  display: grid;
+  gap: 6px;
+  font-size: 13px;
+  color: var(--text-dim);
+}
+
+.modal__field input {
+  padding: 8px 12px;
+  border: 1px solid rgba(255, 255, 255, 0.16);
+  border-radius: 8px;
+  background: rgba(255, 255, 255, 0.04);
+  font-family: var(--font-latin), var(--font-cjk);
+  font-size: 13px;
+  color: var(--text);
+}
+
+.modal__check {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-top: 14px;
+  font-size: 13px;
+}
+
+.modal__actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 8px;
+  margin-top: 20px;
+}
+
+/* 阅读器 */
+.reader-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 12px;
+  margin-top: 18px;
+}
+
+.reader-head__doc {
+  overflow: hidden;
+  font-size: 13px;
+  font-weight: 600;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.reader-head__term {
+  font-size: 12px;
+  color: #ffd9a3;
+}
+
+.page-nav {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-top: 12px;
+}
+
+.page-nav__pos,
+.page-nav__zoom {
+  font-size: 13px;
+  font-variant-numeric: tabular-nums;
+  color: var(--text-dim);
+}
+
+.page-nav__spacer {
+  flex: 1;
+}
+
+.reader-capsule {
+  display: inline-flex;
+  gap: 8px;
+  margin-top: 12px;
+  padding: 6px;
+  border: 1px solid rgba(255, 196, 107, 0.4);
+  border-radius: 999px;
+  background: rgba(27, 20, 32, 0.9);
+}
+
+.reader-stage {
+  margin-top: 14px;
+  overflow: auto;
+}
+
+.pdf-canvas {
+  position: relative;
+  border-radius: 6px;
+  background: #fff;
+}
+
+.pdf-canvas__canvas {
+  display: block;
+}
+
+.text-layer {
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+  line-height: 1;
+  letter-spacing: normal;
+  word-spacing: normal;
+  -webkit-text-size-adjust: none;
+  text-size-adjust: none;
+  color: transparent;
+  user-select: text;
+}
+
+.text-layer__item {
+  position: absolute;
+  white-space: pre;
+  transform-origin: 0 0;
+}
+
+.text-layer__mark {
+  color: transparent;
+  background: rgba(233, 84, 32, 0.32);
+}

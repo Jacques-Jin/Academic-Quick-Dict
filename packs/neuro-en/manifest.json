@@ -1,0 +1,11 @@
+{
+  "id": "neuro-en",
+  "name": "神经工程学术词库",
+  "version": "1.0.0",
+  "schema_version": 1,
+  "entry_count": 30,
+  "sha256": "fb699e5adb9f2a8f623f39a77d02248f57ca8e14291a101a8f7ab5fb8b2f77be",
+  "note": "从本地神经工程文献整理的学术词库，含示例句、学科、关联词与法文别名；参与取词高亮",
+  "highlight_default": true,
+  "built_at": "2026-12-08"
+}

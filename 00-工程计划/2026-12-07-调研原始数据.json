@@ -1,0 +1,804 @@
+{
+ "search": {
+  "stardict dictionary": [
+   {
+    "full_name": "goldendict/goldendict",
+    "stars": 6746,
+    "lang": "C++",
+    "license": "NOASSERTION",
+    "pushed": "2025-10-11",
+    "desc": "A feature-rich dictionary lookup program, supporting multiple dictionary formats (StarDict/Babylon/Lingvo/Dict"
+   },
+   {
+    "full_name": "ilius/pyglossary",
+    "stars": 2720,
+    "lang": "Python",
+    "license": "GPL-3.0",
+    "pushed": "2026-12-07",
+    "desc": "A tool for converting dictionary files aka glossaries to let you use your offline glossaries in any Open Sourc"
+   },
+   {
+    "full_name": "reader-dict/monolingual",
+    "stars": 1016,
+    "lang": "Python",
+    "license": "MIT",
+    "pushed": "2026-12-07",
+    "desc": "The most comprehensive universal, multilingual, and monolingual dictionaries—perfect for e-readers, phones, ta"
+   },
+   {
+    "full_name": "mumu-lhl/Ciyue",
+    "stars": 681,
+    "lang": "Dart",
+    "license": "MIT",
+    "pushed": "2026-12-06",
+    "desc": "An MDict/StarDict/ZIM dictionary app with Android/Windows/Linux/macOS support"
+   },
+   {
+    "full_name": "sth2018/FastWordQuery",
+    "stars": 290,
+    "lang": "Python",
+    "license": "GPL-3.0",
+    "pushed": "2024-03-06",
+    "desc": "Query words definitions or examples etc. from local or web dictionaries to fill into Anki cards."
+   },
+   {
+    "full_name": "Crissium/SilverDict",
+    "stars": 250,
+    "lang": "Python",
+    "license": "GPL-3.0",
+    "pushed": "2026-10-29",
+    "desc": "Web-Based Alternative to GoldenDict"
+   }
+  ],
+  "ECDICT": [
+   {
+    "full_name": "skywind3000/ECDICT",
+    "stars": 8732,
+    "lang": "Python",
+    "license": "MIT",
+    "pushed": "2026-11-02",
+    "desc": "Free English to Chinese Dictionary Database"
+   },
+   {
+    "full_name": "skywind3000/ECDICT-ultimate",
+    "stars": 273,
+    "lang": null,
+    "license": "MIT",
+    "pushed": "2018-05-16",
+    "desc": "Ultimate ECDICT Database"
+   },
+   {
+    "full_name": "program-in-chinese/english-chinese-dictionary",
+    "stars": 38,
+    "lang": "Java",
+    "license": "LGPL-3.0",
+    "pushed": "2018-10-31",
+    "desc": "Java API: 查询英文词和词组的中英释义, 词频, 词形变化等. 数据来源为@skywind3000的ECDICT"
+   },
+   {
+    "full_name": "343534-code/ecdict-macos-dictionary",
+    "stars": 25,
+    "lang": "Python",
+    "license": "MIT",
+    "pushed": "2026-11-30",
+    "desc": "macOS 原生离线英汉词典，约 340 万词条，支持系统查询与 MDX。Offline English–Chinese dictionary for macOS with ~3.4M entries, native L"
+   },
+   {
+    "full_name": "pot-app/pot-app-translate-plugin-ecdict",
+    "stars": 24,
+    "lang": "JavaScript",
+    "license": "GPL-3.0",
+    "pushed": "2024-06-27",
+    "desc": "🧩Offline English-Chinese dictionary Plugin for Pot App (base on https://github.com/skywind3000/ECDICT)"
+   },
+   {
+    "full_name": "PoxenStudio/mydict",
+    "stars": 22,
+    "lang": "Python",
+    "license": "MIT",
+    "pushed": "2026-11-15",
+    "desc": "My Dictionary Service for ECDICT/Star Dict/MDict dictionaries"
+   }
+  ],
+  "pinyin initials": [
+   {
+    "full_name": "shenAlexy/WeChatContacts",
+    "stars": 128,
+    "lang": "Objective-C",
+    "license": null,
+    "pushed": "2020-08-21",
+    "desc": "Implement WeChat address book UI, contact pinyin initials grouped by the A to Z, and contain the contact searc"
+   },
+   {
+    "full_name": "AllenDang/z2y",
+    "stars": 18,
+    "lang": "Go",
+    "license": null,
+    "pushed": "2012-04-30",
+    "desc": "z2y converts (and only converts) chinese character in utf8 encoding into initial Pinyin string."
+   },
+   {
+    "full_name": "onionooO/ChineseToPinyinAndInitials",
+    "stars": 11,
+    "lang": "JavaScript",
+    "license": null,
+    "pushed": "2018-05-16",
+    "desc": "两个文件用于将汉字转化为拼音的JavaScript插件，支持多音字。两个文件均整理于网友的贡献。"
+   },
+   {
+    "full_name": "redguardtoo/fswp",
+    "stars": 10,
+    "lang": "JavaScript",
+    "license": null,
+    "pushed": "2026-08-10",
+    "desc": "Fuzzy Search Web Page in English and Pinyin initials "
+   },
+   {
+    "full_name": "yuyq96/pyshengyun",
+    "stars": 9,
+    "lang": "Python",
+    "license": "Apache-2.0",
+    "pushed": "2020-08-15",
+    "desc": "A Python converter for Chinese Pinyin and Shengyun (initials and finals)"
+   },
+   {
+    "full_name": "XiaoLiu161147/EZSCF",
+    "stars": 8,
+    "lang": "Python",
+    "license": "AGPL-3.0",
+    "pushed": "2020-11-02",
+    "desc": "EZSCF is the name of this purely Python-based RHF/RMP2 program of atomic systems, mainly used for the bachelor"
+   }
+  ],
+  "ocr onnx chinese": [
+   {
+    "full_name": "shibing624/imgocr",
+    "stars": 134,
+    "lang": "Python",
+    "license": "Apache-2.0",
+    "pushed": "2026-04-11",
+    "desc": "Python3 package for Chinese/English OCR,use paddleocr-v5 onnx model(~20MB), with ultra-fast inference speed. 基"
+   },
+   {
+    "full_name": "luckycucu/duguang-ocr-onnx",
+    "stars": 60,
+    "lang": "Python",
+    "license": "Apache-2.0",
+    "pushed": "2025-11-22",
+    "desc": "读光中英文OCR onnx 版本模型使用 | Code for using the ONNX version of DuGuang OCR in both Chinese and English"
+   },
+   {
+    "full_name": "Kazuhito00/PaddleOCRv3-ONNX-Sample",
+    "stars": 50,
+    "lang": "Python",
+    "license": "Apache-2.0",
+    "pushed": "2025-09-14",
+    "desc": "PaddleOCRv3のPythonでのONNX推論サンプル"
+   },
+   {
+    "full_name": "RobinKa/Chinese-Overlay",
+    "stars": 21,
+    "lang": "Python",
+    "license": "MIT",
+    "pushed": "2022-12-08",
+    "desc": "Detects Chinese text and displays an overlay with the corresponding pinyin, phrase translations and optionally"
+   },
+   {
+    "full_name": "xiaofuqing13/chinese-license-plate-recognition",
+    "stars": 16,
+    "lang": "Python",
+    "license": null,
+    "pushed": "2026-03-01",
+    "desc": "中文车牌检测与识别系统，YOLOv5定位车牌+PlateNet字符识别，支持蓝牌/绿牌/双层牌照，解决通用OCR对中文车牌识别率低的问题"
+   },
+   {
+    "full_name": "VrajVyas11/Multilingual_PureJS_Based_OCR",
+    "stars": 12,
+    "lang": "JavaScript",
+    "license": "ISC",
+    "pushed": "2025-10-08",
+    "desc": "Multilingual PureJS OCR: A zero-dependency JS library for accurate text extraction from images. Supports Engli"
+   }
+  ],
+  "tesseract.js": [
+   {
+    "full_name": "naptha/tesseract.js",
+    "stars": 38883,
+    "lang": "JavaScript",
+    "license": "Apache-2.0",
+    "pushed": "2026-05-17",
+    "desc": "Pure Javascript OCR for more than 100 Languages 📖🎉🖥"
+   },
+   {
+    "full_name": "Kr1s77/Python-crawler-tutorial-starts-from-zero",
+    "stars": 4616,
+    "lang": "Python",
+    "license": null,
+    "pushed": "2020-12-02",
+    "desc": "python爬虫教程，带你从零到一，包含js逆向，selenium, tesseract OCR识别,mongodb的使用，以及scrapy框架"
+   },
+   {
+    "full_name": "robertknight/tesseract-wasm",
+    "stars": 388,
+    "lang": "TypeScript",
+    "license": "BSD-2-Clause",
+    "pushed": "2025-11-17",
+    "desc": "JS/WebAssembly build of the Tesseract OCR engine for use in browsers and Node"
+   },
+   {
+    "full_name": "zapolnoch/node-tesseract-ocr",
+    "stars": 320,
+    "lang": "JavaScript",
+    "license": "MIT",
+    "pushed": "2023-07-13",
+    "desc": "A Node.js wrapper for the Tesseract OCR API"
+   },
+   {
+    "full_name": "naptha/tesseract.js-core",
+    "stars": 199,
+    "lang": "JavaScript",
+    "license": "Apache-2.0",
+    "pushed": "2026-03-25",
+    "desc": "Emscripten port of Tesseract C++ API"
+   },
+   {
+    "full_name": "jeromewu/tesseract.js-offline",
+    "stars": 198,
+    "lang": "HTML",
+    "license": null,
+    "pushed": "2022-12-06",
+    "desc": "An example for using tesseract.js in offline"
+   }
+  ],
+  "screenshot translate ocr": [
+   {
+    "full_name": "xushengfeng/eSearch",
+    "stars": 7589,
+    "lang": "TypeScript",
+    "license": "GPL-3.0",
+    "pushed": "2026-11-20",
+    "desc": "截屏 离线OCR 搜索翻译 以图搜图 贴图 录屏 万向滚动截屏 屏幕翻译   Screenshot  Offline OCR   Search   Translate   Search for picture   Pas"
+   },
+   {
+    "full_name": "sw33tLie/macshot",
+    "stars": 4496,
+    "lang": "Swift",
+    "license": "GPL-3.0",
+    "pushed": "2026-11-24",
+    "desc": "Feature-packed native macOS screenshot & recording tool: annotate, auto-redact PII, record GIFs, OCR + transla"
+   },
+   {
+    "full_name": "InkTimeRecord/TTime",
+    "stars": 3371,
+    "lang": "TypeScript",
+    "license": "NOASSERTION",
+    "pushed": "2024-12-15",
+    "desc": "🚀 Screenshots, word marking, OCR, AI, translation software || 截图、划词、文字识别、AI、翻译软件"
+   },
+   {
+    "full_name": "yuan278501381/Tools3000",
+    "stars": 834,
+    "lang": "C++",
+    "license": "GPL-3.0",
+    "pushed": "2026-12-07",
+    "desc": "Native C++20/Rust 28-tool Windows suite (~7.6 MB idle, 0 Electron): instant NTFS & content search (+ 350 KB MC"
+   },
+   {
+    "full_name": "1003129155/jietuba",
+    "stars": 631,
+    "lang": "C++",
+    "license": "MIT",
+    "pushed": "2026-12-07",
+    "desc": "Open-source Windows screenshot tool with scrolling capture, annotation, OCR, translation, pinned-image editing"
+   },
+   {
+    "full_name": "XMuli/SunnyCapturer",
+    "stars": 619,
+    "lang": "C++",
+    "license": "NOASSERTION",
+    "pushed": "2026-11-30",
+    "desc": "跨平台截图软件，支持离线 OCR、图片翻译、贴图、钉图、录屏与 GIF，已归档。 Cross-platform screenshot tool with OCR, translation, pinning, record"
+   }
+  ],
+  "goldendict": [
+   {
+    "full_name": "goldendict/goldendict",
+    "stars": 6746,
+    "lang": "C++",
+    "license": "NOASSERTION",
+    "pushed": "2025-10-11",
+    "desc": "A feature-rich dictionary lookup program, supporting multiple dictionary formats (StarDict/Babylon/Lingvo/Dict"
+   },
+   {
+    "full_name": "xiaoyifang/goldendict-ng",
+    "stars": 3228,
+    "lang": "C++",
+    "license": "NOASSERTION",
+    "pushed": "2026-12-06",
+    "desc": "The Next Generation GoldenDict"
+   },
+   {
+    "full_name": "reader-dict/monolingual",
+    "stars": 1016,
+    "lang": "Python",
+    "license": "MIT",
+    "pushed": "2026-12-07",
+    "desc": "The most comprehensive universal, multilingual, and monolingual dictionaries—perfect for e-readers, phones, ta"
+   },
+   {
+    "full_name": "Ajatt-Tools/mpvacious",
+    "stars": 911,
+    "lang": "Lua",
+    "license": "GPL-3.0",
+    "pushed": "2026-11-21",
+    "desc": "🍜 Adds mpv keybindings to create Anki cards from movies and TV shows."
+   },
+   {
+    "full_name": "Jitendex/Jitendex",
+    "stars": 556,
+    "lang": "C#",
+    "license": "AGPL-3.0",
+    "pushed": "2026-12-06",
+    "desc": "A free, offline, and openly licensed Japanese-to-English dictionary. Updates monthly!"
+   },
+   {
+    "full_name": "Dictionaryphile/GoldenDict_zh_manual",
+    "stars": 506,
+    "lang": null,
+    "license": null,
+    "pushed": "2020-12-10",
+    "desc": "GoldenDict 中文用户手册"
+   }
+  ],
+  "mdict": [
+   {
+    "full_name": "mumu-lhl/Ciyue",
+    "stars": 681,
+    "lang": "Dart",
+    "license": "MIT",
+    "pushed": "2026-12-06",
+    "desc": "An MDict/StarDict/ZIM dictionary app with Android/Windows/Linux/macOS support"
+   },
+   {
+    "full_name": "liuyug/mdict-utils",
+    "stars": 433,
+    "lang": "Python",
+    "license": "MIT",
+    "pushed": "2025-01-02",
+    "desc": "MDict pack/unpack/list/info tool"
+   },
+   {
+    "full_name": "terasum/medict",
+    "stars": 356,
+    "lang": "Go",
+    "license": "GPL-3.0",
+    "pushed": "2026-11-01",
+    "desc": "medict a cross platform dictionary application,support mdict (*.mdx/*.mdd) dictionary format"
+   },
+   {
+    "full_name": "zhansliu/writemdict",
+    "stars": 355,
+    "lang": "Python",
+    "license": "MIT",
+    "pushed": "2017-06-28",
+    "desc": "A library for writing dictionary files in the MDict (.mdx) format"
+   },
+   {
+    "full_name": "mmjang/mdict-query",
+    "stars": 347,
+    "lang": "Python",
+    "license": null,
+    "pushed": "2024-08-21",
+    "desc": "A python module for looking up mdict dictionary file (.mdx and .mdd)."
+   },
+   {
+    "full_name": "csarron/mdict-analysis",
+    "stars": 262,
+    "lang": "Python",
+    "license": null,
+    "pushed": "2021-11-19",
+    "desc": "Imported from mdict analysis"
+   }
+  ],
+  "pdf text extraction": [
+   {
+    "full_name": "firecrawl/pdf-inspector",
+    "stars": 20248,
+    "lang": "Rust",
+    "license": "MIT",
+    "pushed": "2026-12-03",
+    "desc": "Fast Rust library for PDF inspection, classification, and text extraction. Intelligently detects scanned vs te"
+   },
+   {
+    "full_name": "apache/tika",
+    "stars": 4185,
+    "lang": "Java",
+    "license": "Apache-2.0",
+    "pushed": "2026-12-07",
+    "desc": "The Apache Tika toolkit detects and extracts metadata and text from over a thousand different file types (such"
+   },
+   {
+    "full_name": "CatchTheTornado/text-extract-api",
+    "stars": 3195,
+    "lang": "Python",
+    "license": "MIT",
+    "pushed": "2025-12-08",
+    "desc": "Document (PDF, Word, PPTX ...) extraction and parse API using state of the art modern OCRs + Ollama supported "
+   },
+   {
+    "full_name": "dbashford/textract",
+    "stars": 1693,
+    "lang": "HTML",
+    "license": "MIT",
+    "pushed": "2025-12-15",
+    "desc": "node.js module for extracting text from html, pdf, doc, docx, xls, xlsx, csv, pptx, png, jpg, gif, rtf and mor"
+   },
+   {
+    "full_name": "drmingler/docling-api",
+    "stars": 1504,
+    "lang": "Python",
+    "license": "MIT",
+    "pushed": "2026-08-04",
+    "desc": "Easily deployable and scalable backend server that efficiently converts various document formats (pdf, docx, p"
+   },
+   {
+    "full_name": "yfedoseev/pdf_oxide",
+    "stars": 1224,
+    "lang": "Rust",
+    "license": "Apache-2.0",
+    "pushed": "2026-12-01",
+    "desc": "The fastest PDF library for Python and Rust. Text extraction, image extraction, markdown conversion, PDF creat"
+   }
+  ],
+  "json diff patch": [
+   {
+    "full_name": "benjamine/jsondiffpatch",
+    "stars": 5356,
+    "lang": "TypeScript",
+    "license": "MIT",
+    "pushed": "2026-10-29",
+    "desc": "Diff & patch JavaScript objects"
+   },
+   {
+    "full_name": "josephburnett/jd",
+    "stars": 2306,
+    "lang": "Go",
+    "license": "MIT",
+    "pushed": "2026-11-29",
+    "desc": "JSON diff and patch"
+   },
+   {
+    "full_name": "cujojs/jiff",
+    "stars": 641,
+    "lang": "JavaScript",
+    "license": "NOASSERTION",
+    "pushed": "2024-08-11",
+    "desc": "JSON Patch and diff based on rfc6902"
+   },
+   {
+    "full_name": "wI2L/jsondiff",
+    "stars": 632,
+    "lang": "Go",
+    "license": "MIT",
+    "pushed": "2026-11-27",
+    "desc": "Compute the diff between two JSON documents as a series of JSON Patch (RFC6902) operations"
+   },
+   {
+    "full_name": "yudai/gojsondiff",
+    "stars": 554,
+    "lang": "Go",
+    "license": "NOASSERTION",
+    "pushed": "2023-10-18",
+    "desc": "Go JSON Diff"
+   },
+   {
+    "full_name": "wbish/jsondiffpatch.net",
+    "stars": 418,
+    "lang": "C#",
+    "license": "MIT",
+    "pushed": "2025-07-23",
+    "desc": "JSON object diffs and reversible patching (jsondiffpatch compatible)"
+   }
+  ],
+  "sqlite fts5 chinese": [
+   {
+    "full_name": "wangfenjin/simple",
+    "stars": 879,
+    "lang": "C++",
+    "license": "NOASSERTION",
+    "pushed": "2026-05-17",
+    "desc": "支持中文和拼音的 SQLite fts5 全文搜索扩展 ｜ A SQLite3 fts5 tokenizer which supports Chinese and PinYin"
+   },
+   {
+    "full_name": "SageMik/sqlite3_simple",
+    "stars": 25,
+    "lang": "Dart",
+    "license": "MIT",
+    "pushed": "2026-11-24",
+    "desc": "基于 Simple (支持中文和拼音的 SQLite fts5 全文搜索扩展) 和 sqlite3.dart 的 Flutter 库，用于 SQLite 中文和拼音全文搜索 | A Flutter plugin for "
+   },
+   {
+    "full_name": "abczsl520/openclaw-memory-cn",
+    "stars": 9,
+    "lang": "Python",
+    "license": "MIT",
+    "pushed": "2026-10-20",
+    "desc": "🧠 OpenClaw + Ollama 小模型中文记忆系统优化套件 | 55%→100% 命中率 | FTS5 中文分词 bug workaround | 一键诊断+配置+自动维护"
+   },
+   {
+    "full_name": "AgentGameLab/mneme",
+    "stars": 8,
+    "lang": "JavaScript",
+    "license": "MIT",
+    "pushed": "2026-11-16",
+    "desc": "Persistent long-term memory for Claude Code agents — SQLite + FTS5 + sqlite-vec + RRF hybrid recall over MCP, "
+   },
+   {
+    "full_name": "miyayaLora/sqlite-simple-tokenizer",
+    "stars": 5,
+    "lang": "Rust",
+    "license": "Apache-2.0",
+    "pushed": "2026-04-29",
+    "desc": "This's a run-time loadable extension of SQLite fts5, supports Chinese and pinyin word segmentation and search."
+   },
+   {
+    "full_name": "jinqiu193/trace",
+    "stars": 5,
+    "lang": "Python",
+    "license": "MIT",
+    "pushed": "2026-11-05",
+    "desc": "Local multimodal semantic search for your files - powered by Google EmbeddingGemma 2 (ONNX). Text/PDF/image/sc"
+   }
+  ],
+  "划词翻译": [
+   {
+    "full_name": "fighting41love/funNLP",
+    "stars": 84942,
+    "lang": "Python",
+    "license": null,
+    "pushed": "2024-05-10",
+    "desc": "中英文敏感词、语言检测、中外手机/电话归属地/运营商查询、名字推断性别、手机号抽取、身份证抽取、邮箱抽取、中日文人名库、中文缩写库、拆字词典、词汇情感值、停用词、反动词表、暴恐词表、繁简体转换、英文模拟中文发音、汪峰歌词"
+   },
+   {
+    "full_name": "Dujltqzv/Some-Many-Books",
+    "stars": 27017,
+    "lang": null,
+    "license": null,
+    "pushed": "2026-06-18",
+    "desc": "个人收藏书籍列表　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　"
+   },
+   {
+    "full_name": "nextai-translator/nextai-translator",
+    "stars": 25109,
+    "lang": "TypeScript",
+    "license": "AGPL-3.0",
+    "pushed": "2026-12-06",
+    "desc": "基于 ChatGPT API 的划词翻译浏览器插件和跨平台桌面端应用    -    Browser extension and cross-platform desktop application for transl"
+   },
+   {
+    "full_name": "pot-app/pot-desktop",
+    "stars": 19301,
+    "lang": "JavaScript",
+    "license": "GPL-3.0",
+    "pushed": "2026-07-04",
+    "desc": "🌈一个跨平台的划词翻译和OCR软件 | A cross-platform software for text translation and recognition."
+   },
+   {
+    "full_name": "hcfyapp/crx-selection-translate",
+    "stars": 4133,
+    "lang": null,
+    "license": null,
+    "pushed": "2022-03-22",
+    "desc": "一站式划词 / 截图 / 网页全文 / 音视频 AI 翻译扩展。"
+   },
+   {
+    "full_name": "cirosantilli/china-dictatorship",
+    "stars": 3400,
+    "lang": "HTML",
+    "license": "CC-BY-SA-4.0",
+    "pushed": "2026-02-05",
+    "desc": "反中共政治宣传库。Anti Chinese government propaganda. 住在中国真名用户的网友请别给星星，不然你要被警察请喝茶。常见问答集，新闻集和饭店和音乐建议。卐习万岁卐。冠状病毒审查郝海东新疆改造"
+   }
+  ]
+ },
+ "details": {
+  "xiaoyifang/goldendict-ng": {
+   "stars": 3228,
+   "lang": "C++",
+   "license": "NOASSERTION",
+   "pushed": "2026-12-06",
+   "archived": false,
+   "size_kb": 274308,
+   "desc": "The Next Generation GoldenDict"
+  },
+  "skywind3000/ECDICT": {
+   "stars": 8732,
+   "lang": "Python",
+   "license": "MIT",
+   "pushed": "2026-11-02",
+   "archived": false,
+   "size_kb": 131100,
+   "desc": "Free English to Chinese Dictionary Database"
+  },
+  "mozillazg/python-pinyin": {
+   "stars": 5400,
+   "lang": "Python",
+   "license": "MIT",
+   "pushed": "2026-12-07",
+   "archived": false,
+   "size_kb": 10118,
+   "desc": "汉字转拼音(pypinyin)"
+  },
+  "zh-lx/pinyin-pro": {
+   "stars": 4785,
+   "lang": "TypeScript",
+   "license": "MIT",
+   "pushed": "2026-10-10",
+   "archived": false,
+   "size_kb": 25213,
+   "desc": "中文转拼音、拼音音调、拼音声母、拼音韵母、多音字拼音、姓氏拼音、拼音匹配、中文分词"
+  },
+  "naptha/tesseract.js": {
+   "stars": 38883,
+   "lang": "JavaScript",
+   "license": "Apache-2.0",
+   "pushed": "2026-05-17",
+   "archived": false,
+   "size_kb": 109272,
+   "desc": "Pure Javascript OCR for more than 100 Languages 📖🎉🖥"
+  },
+  "RapidAI/RapidOCR": {
+   "stars": 8733,
+   "lang": "Python",
+   "license": "Apache-2.0",
+   "pushed": "2026-12-07",
+   "archived": false,
+   "size_kb": 49370,
+   "desc": "📄 Awesome OCR multiple programing languages toolkits based on ONNX Runtime, OpenVINO, MNN, PaddlePaddle, TensorRT and Py"
+  },
+  "PaddlePaddle/PaddleOCR": {
+   "stars": 93925,
+   "lang": "Python",
+   "license": "Apache-2.0",
+   "pushed": "2026-12-03",
+   "archived": false,
+   "size_kb": 1956427,
+   "desc": "Turn any PDF or image document into structured data for your AI. A powerful, lightweight OCR toolkit that bridges the ga"
+  },
+  "breezedeus/CnOCR": {
+   "stars": 3768,
+   "lang": "Python",
+   "license": "Apache-2.0",
+   "pushed": "2026-07-05",
+   "archived": false,
+   "size_kb": 18177,
+   "desc": "CnOCR: Awesome Chinese/English OCR Python toolkits based on PyTorch. It comes with 20+ well-trained models for different"
+  },
+  "mozilla/pdf.js": {
+   "stars": 54252,
+   "lang": "JavaScript",
+   "license": "Apache-2.0",
+   "pushed": "2026-12-07",
+   "archived": false,
+   "size_kb": 230126,
+   "desc": "PDF Reader in JavaScript"
+  },
+  "jsvine/pdfplumber": {
+   "stars": 10956,
+   "lang": "Python",
+   "license": "MIT",
+   "pushed": "2026-11-21",
+   "archived": false,
+   "size_kb": 21647,
+   "desc": "Plumb a PDF for detailed information about each char, rectangle, line, et cetera — and easily extract text and tables."
+  },
+  "pymupdf/PyMuPDF": {
+   "stars": 11260,
+   "lang": "Python",
+   "license": "AGPL-3.0",
+   "pushed": "2026-12-04",
+   "archived": false,
+   "size_kb": 365662,
+   "desc": "Layout-aware document engine for AI and a feature-rich Python toolkit for extracting, rendering and editing PDFs and oth"
+  },
+  "pot-app/pot-desktop": {
+   "stars": 19301,
+   "lang": "JavaScript",
+   "license": "GPL-3.0",
+   "pushed": "2026-07-04",
+   "archived": true,
+   "size_kb": 81387,
+   "desc": "🌈一个跨平台的划词翻译和OCR软件 | A cross-platform software for text translation and recognition."
+  },
+  "ZGGSONG/STranslate": {
+   "stars": 8845,
+   "lang": "C#",
+   "license": "MIT",
+   "pushed": "2026-12-07",
+   "archived": false,
+   "size_kb": 151557,
+   "desc": "A ready-to-go translation ocr tool developed with WPF/WPF 开发的一款即用即走的翻译、OCR工具"
+  },
+  "CopyTranslator/CopyTranslator": {
+   "stars": 18167,
+   "lang": "TypeScript",
+   "license": "GPL-2.0",
+   "pushed": "2026-02-23",
+   "archived": false,
+   "size_kb": 10964,
+   "desc": "🔠Foreign language reading and translation assistant based on copy and translate."
+  },
+  "benjamine/jsondiffpatch": {
+   "stars": 5356,
+   "lang": "TypeScript",
+   "license": "MIT",
+   "pushed": "2026-10-29",
+   "archived": false,
+   "size_kb": 3962,
+   "desc": "Diff & patch JavaScript objects"
+  },
+  "lucaong/minisearch": {
+   "stars": 6221,
+   "lang": "TypeScript",
+   "license": "MIT",
+   "pushed": "2025-09-16",
+   "archived": false,
+   "size_kb": 5628,
+   "desc": "Tiny and powerful JavaScript full-text search engine for browser and Node"
+  },
+  "nextapps-de/flexsearch": {
+   "stars": 13824,
+   "lang": "JavaScript",
+   "license": "Apache-2.0",
+   "pushed": "2026-06-28",
+   "archived": false,
+   "size_kb": 7568,
+   "desc": "Next-generation full-text search library for Browser and Node.js"
+  },
+  "quickwit-oss/tantivy": {
+   "stars": 16554,
+   "lang": "Rust",
+   "license": "MIT",
+   "pushed": "2026-12-07",
+   "archived": false,
+   "size_kb": 69563,
+   "desc": "Tantivy is a full-text search engine library inspired by Apache Lucene and written in Rust"
+  },
+  "wangfenjin/simple": {
+   "stars": 879,
+   "lang": "C++",
+   "license": "NOASSERTION",
+   "pushed": "2026-05-17",
+   "archived": false,
+   "size_kb": 621,
+   "desc": "支持中文和拼音的 SQLite fts5 全文搜索扩展 ｜ A SQLite3 fts5 tokenizer which supports Chinese and PinYin"
+  },
+  "Dushistov/sdcv": {
+   "stars": 376,
+   "lang": "C++",
+   "license": "GPL-2.0",
+   "pushed": "2026-10-01",
+   "archived": false,
+   "size_kb": 53306,
+   "desc": ""
+  },
+  "tesseract-ocr/tesseract": {
+   "stars": 77818,
+   "lang": "C++",
+   "license": "Apache-2.0",
+   "pushed": "2026-12-07",
+   "archived": false,
+   "size_kb": 56030,
+   "desc": "Tesseract Open Source OCR Engine (main repository)"
+  },
+  "tauri-apps/tauri": {
+   "stars": 113619,
+   "lang": "Rust",
+   "license": "Apache-2.0",
+   "pushed": "2026-12-06",
+   "archived": false,
+   "size_kb": 116218,
+   "desc": "Build smaller, faster, and more secure desktop and mobile applications with a web frontend."
+  }
+ }
+}

@@ -1,0 +1,10 @@
+{
+  "ecdict-50k": {
+    "enabled": true,
+    "highlight": false
+  },
+  "neuro-en": {
+    "enabled": true,
+    "highlight": true
+  }
+}

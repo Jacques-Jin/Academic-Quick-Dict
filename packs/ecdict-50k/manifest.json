@@ -1,0 +1,11 @@
+{
+  "id": "ecdict-50k",
+  "name": "ECDICT 精简词库",
+  "version": "1.0.0",
+  "schema_version": 1,
+  "entry_count": 50000,
+  "sha256": "fbe36d838ad05301034bb6314f2fac1f8241187e7bd285d0b9c7d949bf3d464b",
+  "note": "从 ECDICT 按 frq 词频升序取前 50000 条，不足部分用 bnc 补齐；仅作兜底，不参与取词高亮",
+  "highlight_default": false,
+  "built_at": "2026-12-07"
+}

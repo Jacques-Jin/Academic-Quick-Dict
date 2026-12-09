@@ -1,0 +1,29 @@
+/* 设计令牌（PRD 2.1）。数值改动先改 PRD，再改这里。 */
+:root {
+  color-scheme: dark;
+
+  /* 底色与面板 */
+  --bg-from: #1b1420;
+  --bg-to: #241a2b;
+  --panel: rgba(255, 255, 255, 0.055);
+  --panel-blur: 14px;
+
+  /* 主色与亮线 */
+  --accent: #e95420;
+  /* 面板上的小字用主色时取提亮档，保证 ≥ 4.5:1 */
+  --accent-text: #ff9a70;
+  --line-core: #fff5dc;
+  --line-glow: #ffc46b;
+  --focus-ring: #ffc46b;
+
+  /* 文字：次要文字取正文色 70% 透明度 */
+  --text: #ede6f2;
+  --text-dim: rgba(237, 230, 242, 0.7);
+
+  --radius: 12px;
+  --font-latin: Consolas, 'Cascadia Mono', monospace;
+  --font-cjk: 'Microsoft YaHei', '微软雅黑', sans-serif;
+
+  /* 启动四拍总长（PRD 2.1：380–500 ms 内取 420 ms）；与 BootOverlay 的 BOOT_MS 一致 */
+  --boot-ms: 420ms;
+}

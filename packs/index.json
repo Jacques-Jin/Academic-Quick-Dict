@@ -1,0 +1,183 @@
+{
+  "version": 1,
+  "built_at": "2026-12-07T16:23:49.749Z",
+  "packs": [
+    {
+      "id": "ecdict-50k",
+      "name": "ECDICT 精简词库",
+      "version": "1.0.0",
+      "academic": false,
+      "enabled": true,
+      "highlight": false,
+      "entry_count": 50000
+    },
+    {
+      "id": "neuro-en",
+      "name": "神经工程学术词库",
+      "version": "1.0.0",
+      "academic": true,
+      "enabled": true,
+      "highlight": true,
+      "entry_count": 30
+    }
+  ],
+  "entry_count": 50030,
+  "shards": [
+    {
+      "key": "a",
+      "file": "index/a.json",
+      "rows": 3497,
+      "bytes": 828616
+    },
+    {
+      "key": "b",
+      "file": "index/b.json",
+      "rows": 5601,
+      "bytes": 1331430
+    },
+    {
+      "key": "c",
+      "file": "index/c.json",
+      "rows": 6639,
+      "bytes": 1603123
+    },
+    {
+      "key": "d",
+      "file": "index/d.json",
+      "rows": 5356,
+      "bytes": 1269003
+    },
+    {
+      "key": "e",
+      "file": "index/e.json",
+      "rows": 2201,
+      "bytes": 529484
+    },
+    {
+      "key": "f",
+      "file": "index/f.json",
+      "rows": 3887,
+      "bytes": 937941
+    },
+    {
+      "key": "g",
+      "file": "index/g.json",
+      "rows": 3481,
+      "bytes": 833384
+    },
+    {
+      "key": "h",
+      "file": "index/h.json",
+      "rows": 4027,
+      "bytes": 945133
+    },
+    {
+      "key": "i",
+      "file": "index/i.json",
+      "rows": 2094,
+      "bytes": 526249
+    },
+    {
+      "key": "j",
+      "file": "index/j.json",
+      "rows": 4735,
+      "bytes": 1114466
+    },
+    {
+      "key": "k",
+      "file": "index/k.json",
+      "rows": 2075,
+      "bytes": 487851
+    },
+    {
+      "key": "l",
+      "file": "index/l.json",
+      "rows": 3411,
+      "bytes": 797807
+    },
+    {
+      "key": "m",
+      "file": "index/m.json",
+      "rows": 4446,
+      "bytes": 1052613
+    },
+    {
+      "key": "n",
+      "file": "index/n.json",
+      "rows": 1967,
+      "bytes": 460613
+    },
+    {
+      "key": "o",
+      "file": "index/o.json",
+      "rows": 1262,
+      "bytes": 306099
+    },
+    {
+      "key": "p",
+      "file": "index/p.json",
+      "rows": 4396,
+      "bytes": 1082663
+    },
+    {
+      "key": "q",
+      "file": "index/q.json",
+      "rows": 1615,
+      "bytes": 390653
+    },
+    {
+      "key": "r",
+      "file": "index/r.json",
+      "rows": 4761,
+      "bytes": 1113624
+    },
+    {
+      "key": "s",
+      "file": "index/s.json",
+      "rows": 8807,
+      "bytes": 2138094
+    },
+    {
+      "key": "t",
+      "file": "index/t.json",
+      "rows": 3903,
+      "bytes": 936053
+    },
+    {
+      "key": "u",
+      "file": "index/u.json",
+      "rows": 1524,
+      "bytes": 386547
+    },
+    {
+      "key": "v",
+      "file": "index/v.json",
+      "rows": 768,
+      "bytes": 185056
+    },
+    {
+      "key": "w",
+      "file": "index/w.json",
+      "rows": 3116,
+      "bytes": 745726
+    },
+    {
+      "key": "x",
+      "file": "index/x.json",
+      "rows": 2720,
+      "bytes": 651904
+    },
+    {
+      "key": "y",
+      "file": "index/y.json",
+      "rows": 4848,
+      "bytes": 1153254
+    },
+    {
+      "key": "z",
+      "file": "index/z.json",
+      "rows": 3426,
+      "bytes": 839074
+    }
+  ]
+}

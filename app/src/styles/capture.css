@@ -1,0 +1,337 @@
+/* 取词：裁剪遮罩、裁剪框、图钉面板、命中高亮、悬停提示 */
+
+/* 裁剪态：整页压暗 60%，十字光标 */
+.capture-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 40;
+  display: grid;
+  place-items: center;
+  background: rgba(10, 6, 14, 0.6);
+  cursor: crosshair;
+}
+
+.capture-overlay__await {
+  display: grid;
+  justify-items: center;
+  gap: 6px;
+  padding: 26px 34px;
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  border-radius: var(--radius);
+  background: rgba(27, 20, 32, 0.92);
+  backdrop-filter: blur(14px);
+  cursor: default;
+  text-align: center;
+}
+
+.capture-overlay__title {
+  font-size: 16px;
+  color: var(--line-core);
+}
+
+.capture-overlay__hint {
+  font-size: 13px;
+  color: var(--text-dim);
+}
+
+.capture-overlay__actions {
+  display: flex;
+  gap: 10px;
+  margin-top: 10px;
+}
+
+.capture-overlay__file {
+  display: none;
+}
+
+/* 裁剪框：容器贴合图片，坐标才能与原图对齐 */
+.crop-box {
+  position: relative;
+  display: inline-block;
+  line-height: 0;
+  cursor: crosshair;
+  user-select: none;
+  touch-action: none;
+}
+
+.crop-box__image {
+  display: block;
+  max-width: 92vw;
+  max-height: 86vh;
+  border-radius: 6px;
+  box-shadow: 0 0 0 1px rgba(255, 255, 255, 0.14);
+  pointer-events: none;
+}
+
+.crop-box__selection {
+  position: absolute;
+  border: 1px solid var(--line-core);
+  background: rgba(255, 196, 107, 0.08);
+  box-shadow:
+    0 0 0 1px rgba(255, 196, 107, 0.35),
+    0 0 14px var(--line-glow),
+    inset 0 0 12px rgba(255, 196, 107, 0.22);
+  pointer-events: none;
+}
+
+.crop-box__handle {
+  position: absolute;
+  width: 8px;
+  height: 8px;
+  background: var(--line-core);
+  box-shadow: 0 0 8px var(--line-glow);
+}
+
+.crop-box__handle--nw {
+  left: -4px;
+  top: -4px;
+}
+
+.crop-box__handle--ne {
+  right: -4px;
+  top: -4px;
+}
+
+.crop-box__handle--sw {
+  left: -4px;
+  bottom: -4px;
+}
+
+.crop-box__handle--se {
+  right: -4px;
+  bottom: -4px;
+}
+
+/* 右下角尺寸读数：等宽数字，不盖住选区 */
+.crop-box__size {
+  position: absolute;
+  right: 0;
+  top: calc(100% + 6px);
+  padding: 1px 6px;
+  border-radius: 4px;
+  background: rgba(10, 6, 14, 0.78);
+  font-family: var(--font-latin);
+  font-size: 12px;
+  line-height: 1.5;
+  color: var(--line-core);
+  white-space: nowrap;
+}
+
+.crop-box__hint {
+  position: absolute;
+  left: 50%;
+  bottom: calc(100% + 8px);
+  transform: translateX(-50%);
+  padding: 2px 10px;
+  border-radius: 999px;
+  background: rgba(10, 6, 14, 0.78);
+  font-size: 12px;
+  line-height: 1.6;
+  color: var(--text-dim);
+  white-space: nowrap;
+}
+
+/* 图钉面板 */
+.pin-panel {
+  position: fixed;
+  right: 24px;
+  bottom: 24px;
+  z-index: 30;
+  width: min(460px, 92vw);
+  display: grid;
+  gap: 8px;
+  padding: 10px 12px 12px;
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  border-radius: var(--radius);
+  background: rgba(27, 20, 32, 0.9);
+  backdrop-filter: blur(18px);
+  box-shadow: 0 12px 40px rgba(0, 0, 0, 0.45);
+}
+
+.pin-panel__head {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  cursor: move;
+  user-select: none;
+  touch-action: none;
+}
+
+.pin-panel__title {
+  font-size: 13px;
+  letter-spacing: 0.08em;
+  color: var(--text-dim);
+}
+
+.pin-panel__counts {
+  margin-right: auto;
+  font-family: var(--font-latin);
+  font-size: 12px;
+  color: var(--line-glow);
+}
+
+.pin-panel__area {
+  position: relative;
+  border-radius: 8px;
+  background: rgba(0, 0, 0, 0.35);
+  cursor: crosshair;
+  user-select: none;
+  touch-action: none;
+}
+
+.pin-panel__image {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 8px;
+  pointer-events: none;
+}
+
+.pin-panel__subbox {
+  position: absolute;
+  border: 1px dashed var(--line-glow);
+  background: rgba(255, 196, 107, 0.12);
+  pointer-events: none;
+}
+
+.pin-panel__foot {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  min-height: 24px;
+  font-size: 12px;
+  color: var(--text-dim);
+}
+
+.pin-panel__error {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: #fecaca;
+}
+
+.pin-panel__nohit {
+  color: var(--line-glow);
+}
+
+.pin-panel__elapsed {
+  margin-left: auto;
+  font-family: var(--font-latin);
+}
+
+/* 扫描线：只有左侧 2px 亮线可见，动画整体平移 */
+.sweep-line {
+  position: absolute;
+  left: 0;
+  top: 0;
+  bottom: 0;
+  width: 100%;
+  pointer-events: none;
+}
+
+.sweep-line::before {
+  content: '';
+  position: absolute;
+  left: 0;
+  top: 0;
+  bottom: 0;
+  width: 2px;
+  background: linear-gradient(
+    180deg,
+    transparent,
+    var(--line-glow) 12%,
+    var(--line-core) 50%,
+    var(--line-glow) 88%,
+    transparent
+  );
+  box-shadow: 0 0 12px var(--line-glow);
+}
+
+/* 命中层：命中词暖色底加下划线，未命中词淡灰虚框 */
+.highlight-layer {
+  position: absolute;
+  inset: 0;
+}
+
+.hit {
+  position: absolute;
+  padding: 0;
+  border: 0;
+  border-bottom: 2px solid rgba(255, 196, 107, 0.7);
+  border-radius: 2px;
+  background: rgba(255, 196, 107, 0.16);
+  cursor: pointer;
+  transition:
+    opacity 120ms ease,
+    background-color 120ms ease;
+}
+
+.hit[data-revealed='false'] {
+  opacity: 0;
+  pointer-events: none;
+}
+
+.hit--fallback {
+  border: 1px dashed rgba(237, 230, 242, 0.35);
+  border-radius: 3px;
+  background: rgba(237, 230, 242, 0.05);
+}
+
+.hit:hover,
+.hit:focus-visible {
+  background: rgba(255, 196, 107, 0.36);
+  outline: none;
+}
+
+.word-tooltip {
+  position: absolute;
+  z-index: 5;
+  transform: translate(-50%, -100%);
+  display: flex;
+  align-items: baseline;
+  gap: 8px;
+  padding: 4px 10px;
+  border: 1px solid rgba(255, 196, 107, 0.45);
+  border-radius: 8px;
+  background: rgba(27, 20, 32, 0.95);
+  font-size: 13px;
+  white-space: nowrap;
+  pointer-events: none;
+}
+
+.word-tooltip__term {
+  font-family: var(--font-latin);
+  color: var(--line-core);
+}
+
+.word-tooltip__zh {
+  color: var(--text);
+}
+
+.word-tooltip__hint {
+  font-size: 12px;
+  color: var(--text-dim);
+}
+
+/* 平板：裁剪全屏，图钉改为底部卡片 */
+@media (max-width: 1023px) {
+  .crop-box__image {
+    max-width: 100vw;
+    max-height: 100vh;
+  }
+
+  .pin-panel {
+    left: 0 !important;
+    top: auto !important;
+    right: 0;
+    bottom: 0;
+    width: auto;
+    max-height: 70vh;
+    overflow-y: auto;
+    border-radius: 14px 14px 0 0;
+  }
+
+  .pin-panel__head {
+    cursor: default;
+  }
+}

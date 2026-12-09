@@ -1,0 +1,210 @@
+{
+  "total": 20,
+  "hits": 19,
+  "median_ms": 23.12220000000002,
+  "max_ms": 175.9724,
+  "results": [
+    {
+      "file": "01-electroencephalography.png",
+      "expected": "electroencephalography",
+      "matched": true,
+      "recognized": [
+        "are",
+        "electroencephalography"
+      ],
+      "ms": 175.9724
+    },
+    {
+      "file": "02-impedance.png",
+      "expected": "impedance",
+      "matched": true,
+      "recognized": [
+        "gh",
+        "impedance"
+      ],
+      "ms": 23.716899999999896
+    },
+    {
+      "file": "03-filter.png",
+      "expected": "filter",
+      "matched": true,
+      "recognized": [
+        "he",
+        "filter",
+        "of"
+      ],
+      "ms": 18.772899999999936
+    },
+    {
+      "file": "04-signal.png",
+      "expected": "signal",
+      "matched": true,
+      "recognized": [
+        "G",
+        "signal"
+      ],
+      "ms": 15.229399999999941
+    },
+    {
+      "file": "05-ground.png",
+      "expected": "ground",
+      "matched": true,
+      "recognized": [
+        "\\e",
+        "ground"
+      ],
+      "ms": 30.57860000000005
+    },
+    {
+      "file": "06-frequency.png",
+      "expected": "frequency",
+      "matched": true,
+      "recognized": [
+        "-frequency"
+      ],
+      "ms": 25.78670000000011
+    },
+    {
+      "file": "07-signal.png",
+      "expected": "signal",
+      "matched": true,
+      "recognized": [
+        "d",
+        "signal",
+        "¢"
+      ],
+      "ms": 23.797700000000077
+    },
+    {
+      "file": "08-electrode.png",
+      "expected": "electrode",
+      "matched": true,
+      "recognized": [
+        "e",
+        "electrode"
+      ],
+      "ms": 31.382700000000114
+    },
+    {
+      "file": "09-impedance.png",
+      "expected": "impedance",
+      "matched": true,
+      "recognized": [
+        "t",
+        "impedance"
+      ],
+      "ms": 22.597800000000007
+    },
+    {
+      "file": "10-reference.png",
+      "expected": "reference",
+      "matched": true,
+      "recognized": [
+        "vith",
+        "reference"
+      ],
+      "ms": 25.6404
+    },
+    {
+      "file": "11-channel.png",
+      "expected": "channel",
+      "matched": true,
+      "recognized": [
+        "-channel",
+        "EF"
+      ],
+      "ms": 21.400800000000118
+    },
+    {
+      "file": "12-signal.png",
+      "expected": "signal",
+      "matched": true,
+      "recognized": [
+        "I",
+        "signal"
+      ],
+      "ms": 17.40210000000002
+    },
+    {
+      "file": "13-electroencephalography.png",
+      "expected": "electroencephalography",
+      "matched": true,
+      "recognized": [
+        "are",
+        "electroencephalography"
+      ],
+      "ms": 68.22199999999998
+    },
+    {
+      "file": "14-impedance.png",
+      "expected": "impedance",
+      "matched": true,
+      "recognized": [
+        "gh",
+        "impedance"
+      ],
+      "ms": 22.596500000000106
+    },
+    {
+      "file": "15-ground.png",
+      "expected": "ground",
+      "matched": true,
+      "recognized": [
+        "\\e",
+        "ground"
+      ],
+      "ms": 21.616100000000188
+    },
+    {
+      "file": "16-frequency.png",
+      "expected": "frequency",
+      "matched": true,
+      "recognized": [
+        "-frequency"
+      ],
+      "ms": 23.179300000000012
+    },
+    {
+      "file": "17-latency.png",
+      "expected": "latency",
+      "matched": true,
+      "recognized": [
+        "t",
+        "latency",
+        "wa"
+      ],
+      "ms": 27.605999999999995
+    },
+    {
+      "file": "18-filter.png",
+      "expected": "filter",
+      "matched": true,
+      "recognized": [
+        "ust",
+        "filter",
+        "se"
+      ],
+      "ms": 21.601799999999912
+    },
+    {
+      "file": "19-signal.png",
+      "expected": "signal",
+      "matched": false,
+      "recognized": [
+        "1d",
+        "signal-t"
+      ],
+      "ms": 23.06510000000003
+    },
+    {
+      "file": "20-noise.png",
+      "expected": "noise",
+      "matched": true,
+      "recognized": [
+        "noise",
+        "er"
+      ],
+      "ms": 17.634500000000116
+    }
+  ]
+}

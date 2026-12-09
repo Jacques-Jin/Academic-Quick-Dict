@@ -1,0 +1,11 @@
+{
+  "id": "synthetic-100k",
+  "name": "合成性能测试词库",
+  "version": "1.0.0",
+  "schema_version": 1,
+  "entry_count": 100000,
+  "sha256": "7ee54e53aa9f31f1840ce023cb77963a2fc1bca45efa2d028ba92f62361bf594",
+  "note": "仅用于 A2 性能测试，不进入运行时索引",
+  "highlight_default": false,
+  "built_at": "2026-12-07"
+}
